@@ -13,7 +13,7 @@ Each node of this graph represents a token, their number is associated with thei
                                \__________(Jean-Pierre)¹¹_________⮭
 ```
 ## PoS Graph (Part of Speech Graph)
-The PoS Graph corresponds to a graph with the best path of the Analysis Graph. Also the words are replaced with their root.
+The PoS Graph corresponds to a graph with the most likely path of the Analysis Graph which is determined in the PoS Tagging step of the analysis. Also the words are replaced with their root in the dictionary.
 
 **Example:**
 ```                        
@@ -22,7 +22,7 @@ The PoS Graph corresponds to a graph with the best path of the Analysis Graph. A
            ()⁰⎯>(Le)²⎯>(chat)³⎯>(de)⁴⎯>(Jean-Pierre)⁵⎯>(être)⁶⎯>(marron)⁷⎯>(.)⁸⎯>()¹
 ```
 ## Dependency Graph
-Each node of this graph represents a node in the PoS Graph. The edges represent the dependency between the words in the sentence.
+Each node of this graph represents a node in the PoS Graph but without its content. The edges represent the syntactic dependency between the words in the sentence.
 
 **Example:**
 ```                        
