@@ -1,0 +1,41 @@
+# LIMA Data structures
+
+The results of the different steps of the process are stored in four graphs: the Analysis Graph, the PoS Graph, the Dependency Graph and the Annotation graph. Each of them begins with the node 0 and end with the node 1 to improve the readability. 
+
+## Analysis Graph
+Each node of this graph represents a token, their number is associated with their position in the sentence and they are linked if they are linked with their neighbors. If Lima detects an idioms it will add a node with the linked words and will add edges in the graph to connect it with the words before and after. This is done to create different alternatives paths before choosing the best one.\
+
+**Example:**
+```                        
+                            Les chats de Jean-Pierre sont marrons.
+                                          ⇓
+    ()⁰⎯>(Les)²⎯>(chats)³⎯>(de)⁴⎯>(Jean)⁵⎯>(-)⁶⎯>(Pierre)⁷⎯>(est)⁸⎯>(marrons)⁹⎯>(.)¹⁰⎯>()¹
+                               \__________(Jean-Pierre)¹¹_________⮭
+```
+## PoS Graph (Part of Speech Graph)
+The PoS Graph corresponds to a graph with the best path of the Analysis Graph. Also the words are replaced with their root.\
+**Example:**
+```                        
+                            Le chat de Jean-Pierre est marron.
+                                          ⇓
+           ()⁰⎯>(Le)²⎯>(chat)³⎯>(de)⁴⎯>(Jean-Pierre)⁵⎯>(être)⁶⎯>(marron)⁷⎯>(.)⁸⎯>()¹
+```
+## Dependency Graph
+Each node of this graph represents a node in the PoS Graph. The edges represent the dependency between the words in the sentence.\
+**Example:**
+```                        
+                            Le chat de Jean-Pierre est marron.
+                                          ⇓
+                     ()⁰  ()²⎯>()³  ()⁴⎯>()⁵  ()⁶<⎯()⁷  ()⁸  ()¹
+                            \________⮭__________⮭ 
+
+```
+## Annotation Graph
+Each node of all the three previous graph is stored with a node in the Annotation Graph. It is used to establish the correspondence between the nodes of the different graphs and to annotate the nodes that have a special meaning like a named entity.\
+**Example:**
+```                        
+                            Le chat de Jean-Pierre est marron.
+                                          ⇓
+ ()⁰ ⎯⎯.....⎯(AnalysisGraph:11;NamedEntity:PERSON)⎯>(PoSGraph:5)⎯>(DependencyGraph:5)⎯....⎯()¹
+                                                         \______________________________________⮭
+```
