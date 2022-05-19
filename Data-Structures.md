@@ -40,5 +40,5 @@ Each node of all the three previous graph is stored with a node in the Annotatio
                          Les chats de Jean-Pierre sont marrons.
                                           ⇓
  ()⁰ ⎯⎯.....⎯(AnalysisGraph:11;NamedEntity:PERSON)⎯>(PoSGraph:5)⎯>(DependencyGraph:5)⎯....⎯()¹
-                                                         \______________________________________⮭
+                                      \______________________________________⮭
 ```
