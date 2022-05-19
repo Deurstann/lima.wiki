@@ -9,15 +9,15 @@ Each node of this graph represents a token, their number is associated with thei
 ```                        
                             Les chats de Jean-Pierre sont marrons.
                                           ⇓
-    ()⁰⎯>(Les)²⎯>(chats)³⎯>(de)⁴⎯>(Jean)⁵⎯>(-)⁶⎯>(Pierre)⁷⎯>(est)⁸⎯>(marrons)⁹⎯>(.)¹⁰⎯>()¹
+    ()⁰⎯>(Les)²⎯>(chats)³⎯>(de)⁴⎯>(Jean)⁵⎯>(-)⁶⎯>(Pierre)⁷⎯>(sont)⁸⎯>(marrons)⁹⎯>(.)¹⁰⎯>()¹
                                \__________(Jean-Pierre)¹¹_________⮭
 ```
 ## PoS Graph (Part of Speech Graph)
-The PoS Graph corresponds to a graph with the most likely path of the Analysis Graph which is determined in the PoS Tagging step of the analysis. Also the words are replaced with their root in the dictionary.
+The PoS Graph corresponds to a graph with the most likely path of the Analysis Graph which is determined in the PoS Tagging step of the analysis. Also the words are replaced with the associated lemma in the dictionary.
 
 **Example:**
 ```                        
-                            Le chat de Jean-Pierre est marron.
+                            Les chats de Jean-Pierre sont marrons.
                                           ⇓
            ()⁰⎯>(Le)²⎯>(chat)³⎯>(de)⁴⎯>(Jean-Pierre)⁵⎯>(être)⁶⎯>(marron)⁷⎯>(.)⁸⎯>()¹
 ```
@@ -26,7 +26,7 @@ Each node of this graph represents a node in the PoS Graph but without its conte
 
 **Example:**
 ```                        
-                            Le chat de Jean-Pierre est marron.
+                         Les chats de Jean-Pierre sont marrons.
                                           ⇓
                      ()⁰  ()²⎯>()³  ()⁴⎯>()⁵  ()⁶<⎯()⁷  ()⁸  ()¹
                             \________⮭__________⮭ 
@@ -37,7 +37,7 @@ Each node of all the three previous graph is stored with a node in the Annotatio
 
 **Example:**
 ```                        
-                            Le chat de Jean-Pierre est marron.
+                         Les chats de Jean-Pierre sont marrons.
                                           ⇓
  ()⁰ ⎯⎯.....⎯(AnalysisGraph:11;NamedEntity:PERSON)⎯>(PoSGraph:5)⎯>(DependencyGraph:5)⎯....⎯()¹
                                                          \______________________________________⮭
