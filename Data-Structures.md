@@ -13,7 +13,7 @@ Each node of this graph represents a token, their number is associated with thei
                                \__________(Jean-Pierre)¹¹_________⮭
 ```
 ## PoS Graph (Part of Speech Graph)
-The PoS Graph corresponds to a graph with the most likely path of the Analysis Graph which is determined in the PoS Tagging step of the analysis. Also the words are replaced with the associated lemma in the dictionary.
+The PoS Graph corresponds to a graph with the most likely path of the Analysis Graph which is determined in the PoS Tagging step of the analysis. In this graph the words are represented with the associated lemma in the dictionary.
 
 **Example:**
 ```                        
