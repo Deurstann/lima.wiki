@@ -7,7 +7,7 @@ Each node of this graph represents a token, their number is associated with thei
 
 **Example:**
 ```                        
-                            Les chats de Jean-Pierre sont marrons.
+                         Les chats de Jean-Pierre sont marrons.
                                           ⇓
     ()⁰⎯>(Les)²⎯>(chats)³⎯>(de)⁴⎯>(Jean)⁵⎯>(-)⁶⎯>(Pierre)⁷⎯>(sont)⁸⎯>(marrons)⁹⎯>(.)¹⁰⎯>()¹
                                \__________(Jean-Pierre)¹¹_________⮭
@@ -17,7 +17,7 @@ The PoS Graph corresponds to a graph with the most likely path of the Analysis G
 
 **Example:**
 ```                        
-                            Les chats de Jean-Pierre sont marrons.
+                         Les chats de Jean-Pierre sont marrons.
                                           ⇓
            ()⁰⎯>(Le)²⎯>(chat)³⎯>(de)⁴⎯>(Jean-Pierre)⁵⎯>(être)⁶⎯>(marron)⁷⎯>(.)⁸⎯>()¹
 ```
