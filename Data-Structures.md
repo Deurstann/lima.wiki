@@ -3,7 +3,7 @@
 The results of the different steps of the process are stored in four graphs: the Analysis Graph, the PoS Graph, the Dependency Graph and the Annotation graph. They are built during the analysis and are shared via the AnalysisContent class. The nodes in the graphs are identified with a number which corresponds to there position. To improve the readability, all of them begin with the node 0 and end with the node 1. 
 
 ## Analysis Graph
-Each node of this graph represents a token, their number is associated with their position in the sentence and they are linked if they are linked with their neighbors. If Lima detects an idioms it will add a node with the linked words and will add edges in the graph to connect it with the words before and after. This is done to create different alternatives paths before choosing the best one.
+Each node of this graph represents a token, their number is associated with their position in the sentence and they are linked with their neighbors. If Lima detects an idioms it will add a node with the linked words and will add edges in the graph to connect it with the words before and after. This is done to create different alternatives paths before choosing the best one.
 
 **Example:**
 ```                        
